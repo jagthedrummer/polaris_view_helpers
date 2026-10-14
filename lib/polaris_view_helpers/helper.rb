@@ -217,7 +217,8 @@ module PolarisViewHelpers
           method: button_options[:method],
           remote: button_options[:remote],
           target: button_options[:target],
-          confirm: button_options[:confirm]
+          confirm: button_options[:confirm],
+          other_data: button_options[:data] || {}
         }
       )
     end
